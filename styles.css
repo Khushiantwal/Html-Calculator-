@@ -1,0 +1,37 @@
+Body
+{
+Background-color:gray;
+}
+.box
+{
+Padding:30px;
+Border:5px solid black;
+Margin:30px;
+Width:250px;
+}
+input
+{
+Font-size:15px;
+color:black;
+Width:250px;
+Height:80px;
+border-widhth:1px;
+border-color:black;
+}
+.button-box
+{
+color:blue;
+Font-size:10px;
+Padding:10px;
+Border:1px solid black;
+Margin:10px;
+Display:grid;
+grid-template-columns:repeat(4,1fr);
+Gap:10px;
+}
+Button
+{
+Width:40px;
+Height:40px;
+}
+
